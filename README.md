@@ -1,16 +1,15 @@
-## Hi there 👋
+## Daniel Engelhardt
 
-<!--
-**hardnold/hardnold** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering leader and technical co-founder with 15+ years in tech — from sysadmin roots through product to CTO.
 
-Here are some ideas to get you started:
+Currently available as **Interim / Fractional CTO** and **AI Transformation consultant** via [ed.solutions](https://edsolutions.de).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Recent work at Evolute (B2B SaaS, manufacturing):**
+- Built engineering team from 0 → 7 across 🇩🇪 🇳🇬 🇪🇸 🇮🇷
+- Grew MRR from ~5k to ~50k; supported two funding rounds (1.2M)
+- Moved the team to AI-first development (Cursor + Claude Code) — cut delivery time ~45%
+- Zero outages. 100% uptime.
+
+**Focus areas:** Engineering leadership · AI-native teams · B2B SaaS · Agentic workflows
+
+📍 Düsseldorf, Germany &nbsp;·&nbsp; 📧 daniel@edsolutions.de &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/dnlnglhrdt)
